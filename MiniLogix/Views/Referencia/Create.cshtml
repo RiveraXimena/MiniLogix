@@ -20,9 +20,16 @@
         <input asp-for="Estatus" class="form-control" />
     </div>
     <div class="mb-3">
-        <label asp-for="IdEmpresa" class="form-label"></label>
-        <input asp-for="IdEmpresa" class="form-control" />
+        <label class="form-label">Empresa</label>
+        <select asp-for="IdEmpresa" class="form-select" required>
+            <option value="">-- Selecciona una empresa --</option>
+            @foreach (var e in ViewBag.Empresas)
+            {
+                <option value="@e.IdEmpresa">@e.Nombre</option>
+            }
+        </select>
     </div>
+
     <button type="submit" class="btn btn-primary">Crear</button>
 </form>
 

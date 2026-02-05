@@ -10,6 +10,8 @@ namespace MiniLogix.Models
     {
         [Key]
         [Column("id_empresa")]
+
+        [Required]
         public int IdEmpresa { get; set; }
 
         [Column("nombre")]
