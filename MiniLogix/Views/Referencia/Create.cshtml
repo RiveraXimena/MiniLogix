@@ -1,0 +1,32 @@
+﻿@model MiniLogix.Models.Referencia
+
+<h2>Crear Referencia</h2>
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label asp-for="NumeroReferencia" class="form-label"></label>
+        <input asp-for="NumeroReferencia" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Aduana" class="form-label"></label>
+        <input asp-for="Aduana" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="TipoTrafico" class="form-label"></label>
+        <input asp-for="TipoTrafico" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Estatus" class="form-label"></label>
+        <input asp-for="Estatus" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="IdEmpresa" class="form-label"></label>
+        <input asp-for="IdEmpresa" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Crear</button>
+</form>
+
+
+
+
+

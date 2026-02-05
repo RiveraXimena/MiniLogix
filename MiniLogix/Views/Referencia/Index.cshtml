@@ -1,0 +1,27 @@
+﻿@model IEnumerable<MiniLogix.Models.Referencia>
+
+<h2>Monitor de Operaciones</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Referencia</th>
+            <th>Aduana</th>
+            <th>Tipo Tráfico</th>
+            <th>Estatus</th>
+            <th>Empresa</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var r in Model)
+        {
+            <tr>
+                <td>@r.NumeroReferencia</td>
+                <td>@r.Aduana</td>
+                <td>@r.TipoTrafico</td>
+                <td>@r.Estatus</td>
+                <td>@r.Empresa?.Nombre</td>
+            </tr>
+        }
+    </tbody>
+</table>

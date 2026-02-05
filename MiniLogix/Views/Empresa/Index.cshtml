@@ -1,0 +1,25 @@
+﻿@model IEnumerable<MiniLogix.Models.Empresa>
+
+<h2>Catálogo de Empresas</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>RFC</th>
+            <th>Fecha de Registro</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var e in Model)
+        {
+            <tr>
+                <td>@e.IdEmpresa</td>
+                <td>@e.Nombre</td>
+                <td>@e.Rfc</td>
+                <td>@e.FechaRegistro.ToString("yyyy-MM-dd HH:mm")</td>
+            </tr>
+        }
+    </tbody>
+</table>
